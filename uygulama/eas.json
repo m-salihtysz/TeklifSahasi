@@ -1,0 +1,9 @@
+{
+  "cli": { "appVersionSource": "remote" },
+  "build": {
+    "gelistirme": { "developmentClient": true, "distribution": "internal" },
+    "deneme": { "distribution": "internal", "android": { "buildType": "apk" } },
+    "production": { "autoIncrement": true }
+  },
+  "submit": { "production": {} }
+}

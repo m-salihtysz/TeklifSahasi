@@ -1,0 +1,570 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T14:21:59Z"
+ },
+ "title": "İnşaat uygulaması ekran taslakları",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Giris.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Telefonla giriş"
+  },
+  "SmsKod.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "SMS kodu"
+  },
+  "Main.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Rol seçimi"
+  },
+  "ProfilOlustur.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Kayıt"
+  },
+  "SehirSec.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Şehir seç"
+  },
+  "IlceSec.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "İlçe seç"
+  },
+  "FirmaKayit.dc.html": {
+   "x": 0,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Kayıt"
+  },
+  "FirmaProjeler.dc.html": {
+   "x": 470,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Projelerim"
+  },
+  "FirmaYeniIs.dc.html": {
+   "x": 940,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Yeni iş, proje bilgisi"
+  },
+  "FirmaIsAc.dc.html": {
+   "x": 1410,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: İş aç"
+  },
+  "KategoriSec.dc.html": {
+   "x": 1880,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "İş kalemi: Meslek seç"
+  },
+  "KalemDetay.dc.html": {
+   "x": 2350,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: İş kalemi detayı"
+  },
+  "FirmaMalzemeListesi.dc.html": {
+   "x": 2820,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Malzeme listesi"
+  },
+  "FirmaSartlar.dc.html": {
+   "x": 3290,
+   "y": 1204,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Şartlar ve ödeme"
+  },
+  "FirmaProjeDetay.dc.html": {
+   "x": 0,
+   "y": 2408,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Proje detayı"
+  },
+  "FirmaTeklifler.dc.html": {
+   "x": 470,
+   "y": 2408,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Teklifleri karşılaştır"
+  },
+  "FirmaMalzemeTeklifleri.dc.html": {
+   "x": 940,
+   "y": 2408,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Malzeme teklifleri"
+  },
+  "FirmaMaliyet.dc.html": {
+   "x": 1410,
+   "y": 2408,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Proje maliyeti"
+  },
+  "FirmaAra.dc.html": {
+   "x": 1880,
+   "y": 2408,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Usta ve malzemeci ara"
+  },
+  "FirmaProfil.dc.html": {
+   "x": 2350,
+   "y": 2408,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Profil"
+  },
+  "UstaIsler.dc.html": {
+   "x": 0,
+   "y": 3612,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: İş fırsatları"
+  },
+  "UstaIsDetay.dc.html": {
+   "x": 470,
+   "y": 3612,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: İş detayı"
+  },
+  "UstaTeklif.dc.html": {
+   "x": 940,
+   "y": 3612,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Teklif ver"
+  },
+  "UstaTekliflerim.dc.html": {
+   "x": 1410,
+   "y": 3612,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Tekliflerim"
+  },
+  "UstaProfil.dc.html": {
+   "x": 1880,
+   "y": 3612,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Profil"
+  },
+  "UstaDuzenle.dc.html": {
+   "x": 2350,
+   "y": 3612,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Ekip ve müsaitlik"
+  },
+  "UstaSartlar.dc.html": {
+   "x": 2820,
+   "y": 3612,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Çalışma şartları"
+  },
+  "MalzemeciKayit.dc.html": {
+   "x": 0,
+   "y": 4816,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Kayıt"
+  },
+  "MalzemeTalepler.dc.html": {
+   "x": 470,
+   "y": 4816,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Gelen talepler"
+  },
+  "MalzemeTeklif.dc.html": {
+   "x": 940,
+   "y": 4816,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Fiyat gir"
+  },
+  "MalzemeTekliflerim.dc.html": {
+   "x": 1410,
+   "y": 4816,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Tekliflerim"
+  },
+  "MalzemeciProfil.dc.html": {
+   "x": 1880,
+   "y": 4816,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Profil"
+  },
+  "MalzemeciEkle.dc.html": {
+   "x": 2350,
+   "y": 4816,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Fotoğraf ekle"
+  },
+  "UstaVitrin.dc.html": {
+   "x": 0,
+   "y": 6020,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Profil: Usta"
+  },
+  "IsGoster.dc.html": {
+   "x": 470,
+   "y": 6020,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Ustanın işi"
+  },
+  "IsEkle.dc.html": {
+   "x": 940,
+   "y": 6020,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Yaptığın işi ekle"
+  },
+  "FirmaVitrin.dc.html": {
+   "x": 1410,
+   "y": 6020,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Profil: Firma"
+  },
+  "FirmaIsGoster.dc.html": {
+   "x": 1880,
+   "y": 6020,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firmanın projesi"
+  },
+  "FirmaIsEkle.dc.html": {
+   "x": 2350,
+   "y": 6020,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Proje ekle"
+  },
+  "MalzemeciVitrin.dc.html": {
+   "x": 2820,
+   "y": 6020,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Profil: Malzemeci"
+  },
+  "Mesajlar.dc.html": {
+   "x": 0,
+   "y": 7224,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Firma: Mesajlar"
+  },
+  "Mesaj.dc.html": {
+   "x": 470,
+   "y": 7224,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Mesajlaşma"
+  },
+  "UstaMesajlar.dc.html": {
+   "x": 940,
+   "y": 7224,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Mesajlar"
+  },
+  "UstaMesaj.dc.html": {
+   "x": 1410,
+   "y": 7224,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Mesajlaşma"
+  },
+  "MalzemeciMesajlar.dc.html": {
+   "x": 1880,
+   "y": 7224,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Mesajlar"
+  },
+  "MalzemeciMesaj.dc.html": {
+   "x": 2350,
+   "y": 7224,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Mesajlaşma"
+  },
+  "Bildirimler.dc.html": {
+   "x": 0,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Bildirimler"
+  },
+  "UstaBildirimler.dc.html": {
+   "x": 470,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Usta: Bildirimler"
+  },
+  "MalzemeciBildirimler.dc.html": {
+   "x": 940,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Malzemeci: Bildirimler"
+  },
+  "Ayarlar.dc.html": {
+   "x": 1410,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Profil ve ayarlar"
+  },
+  "UstaAyarlar.dc.html": {
+   "x": 1880,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Profil ve ayarlar"
+  },
+  "MalzemeciAyarlar.dc.html": {
+   "x": 2350,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Profil ve ayarlar"
+  },
+  "BildirimAyar.dc.html": {
+   "x": 2820,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Bildirim tercihleri"
+  },
+  "Gizlilik.dc.html": {
+   "x": 3290,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Numara gizliliği"
+  },
+  "Sikayet.dc.html": {
+   "x": 3760,
+   "y": 8428,
+   "w": 390,
+   "h": 844,
+   "is_interactive": true,
+   "title": "Şikayet et veya engelle"
+  }
+ },
+ "order": [
+  "Giris.dc.html",
+  "SmsKod.dc.html",
+  "Main.dc.html",
+  "ProfilOlustur.dc.html",
+  "SehirSec.dc.html",
+  "IlceSec.dc.html",
+  "FirmaKayit.dc.html",
+  "FirmaProjeler.dc.html",
+  "FirmaYeniIs.dc.html",
+  "FirmaIsAc.dc.html",
+  "KategoriSec.dc.html",
+  "KalemDetay.dc.html",
+  "FirmaMalzemeListesi.dc.html",
+  "FirmaSartlar.dc.html",
+  "FirmaProjeDetay.dc.html",
+  "FirmaTeklifler.dc.html",
+  "FirmaMalzemeTeklifleri.dc.html",
+  "FirmaMaliyet.dc.html",
+  "FirmaAra.dc.html",
+  "FirmaProfil.dc.html",
+  "UstaIsler.dc.html",
+  "UstaIsDetay.dc.html",
+  "UstaTeklif.dc.html",
+  "UstaTekliflerim.dc.html",
+  "UstaProfil.dc.html",
+  "UstaDuzenle.dc.html",
+  "UstaSartlar.dc.html",
+  "MalzemeciKayit.dc.html",
+  "MalzemeTalepler.dc.html",
+  "MalzemeTeklif.dc.html",
+  "MalzemeTekliflerim.dc.html",
+  "MalzemeciProfil.dc.html",
+  "MalzemeciEkle.dc.html",
+  "UstaVitrin.dc.html",
+  "IsGoster.dc.html",
+  "IsEkle.dc.html",
+  "FirmaVitrin.dc.html",
+  "FirmaIsGoster.dc.html",
+  "FirmaIsEkle.dc.html",
+  "MalzemeciVitrin.dc.html",
+  "Mesajlar.dc.html",
+  "Mesaj.dc.html",
+  "UstaMesajlar.dc.html",
+  "UstaMesaj.dc.html",
+  "MalzemeciMesajlar.dc.html",
+  "MalzemeciMesaj.dc.html",
+  "Bildirimler.dc.html",
+  "UstaBildirimler.dc.html",
+  "MalzemeciBildirimler.dc.html",
+  "Ayarlar.dc.html",
+  "UstaAyarlar.dc.html",
+  "MalzemeciAyarlar.dc.html",
+  "BildirimAyar.dc.html",
+  "Gizlilik.dc.html",
+  "Sikayet.dc.html"
+ ],
+ "notes": {
+  "t0": {
+   "x": 0,
+   "y": -260,
+   "text": "Giriş ve kayıt",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "t1": {
+   "x": 0,
+   "y": 944,
+   "text": "Firma: iş açma",
+   "kind": "title1",
+   "maxW": 3680
+  },
+  "t2": {
+   "x": 0,
+   "y": 2148,
+   "text": "Firma: teklifler ve profil",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "t3": {
+   "x": 0,
+   "y": 3352,
+   "text": "Usta",
+   "kind": "title1",
+   "maxW": 3210
+  },
+  "t4": {
+   "x": 0,
+   "y": 4556,
+   "text": "Malzemeci",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "t5": {
+   "x": 0,
+   "y": 5760,
+   "text": "Herkese açık profiller ve yapılan işler",
+   "kind": "title1",
+   "maxW": 3210
+  },
+  "t6": {
+   "x": 0,
+   "y": 6964,
+   "text": "Mesajlar",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "t7": {
+   "x": 0,
+   "y": 8168,
+   "text": "Bildirimler ve ayarlar",
+   "kind": "title1",
+   "maxW": 4150
+  }
+ },
+ "designSystems": []
+}

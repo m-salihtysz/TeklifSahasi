@@ -1,0 +1,90 @@
+{
+  "surum": "2026-12-25",
+  "yayinci": {
+    "unvan": "[YAYINCININ ADI / UNVANI]",
+    "adres": "[AÇIK ADRES]",
+    "eposta": "[İLETİŞİM E-POSTASI]",
+    "sehir": "[MAHKEME ŞEHRİ]",
+    "sunucuBolgesi": "Avrupa Birliği"
+  },
+  "metinler": {
+    "aydinlatma": {
+      "baslik": "KVKK Aydınlatma Metni",
+      "bolumler": [
+        { "baslik": "Veri sorumlusu", "maddeler": ["6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) uyarınca veri sorumlusu {{unvan}} ({{adres}}, {{eposta}}) olarak kişisel verilerinizi aşağıda anlatıldığı gibi işliyoruz."] },
+        { "baslik": "İşlediğimiz veriler", "maddeler": [
+          "Kimlik ve iletişim: ad soyad, firma ya da mağaza adı, yetkili adı, cep telefonu numarası, il, ilçe, adres.",
+          "Mesleki bilgiler: meslekler, deneyim, ekip sayısı, müsaitlik, çalışma bölgesi, kuruluş yılı, faaliyet alanı.",
+          "Uygulamada oluşturduklarınız: iş ve proje bilgileri, teklifler, mesajlar ve ekleri, yüklediğiniz fotoğraf, çizim ve belgeler, taslaklar, favoriler, bütçe bilgisi.",
+          "Güvenlik kayıtları: şikayet ve engelleme kayıtları, giriş ve işlem zamanları, sunucunun tuttuğu teknik kayıtlar (IP adresi dahil).",
+          "Bildirim açıksa telefonunuzun bildirim kimliği.",
+          "Konum (GPS), rehber, ödeme ya da kart bilgisi toplamıyoruz. Reklam ve izleme aracı kullanmıyoruz."
+        ] },
+        { "baslik": "Amaçlar", "maddeler": [
+          "Hesabınızı açmak ve telefon numaranızı doğrulamak.",
+          "Firma, usta ve malzemecilerin birbirini bulmasını, teklif vermesini ve haberleşmesini sağlamak.",
+          "Bildirim göndermek, destek taleplerinizi yanıtlamak.",
+          "Kötüye kullanımı, sahte ilanı ve rahatsız edici davranışı önlemek; yasal yükümlülükleri yerine getirmek."
+        ] },
+        { "baslik": "Toplama yöntemi ve hukuki sebep", "maddeler": [
+          "Verileriniz uygulamaya kendiniz yazdığınız, yüklediğiniz ya da uygulamayı kullanırken oluşan kayıtlardan elektronik olarak toplanır.",
+          "Hukuki sebepler KVKK madde 5/2: bir sözleşmenin (kullanım şartlarının) kurulması ve ifası (c), hukuki yükümlülüğün yerine getirilmesi (ç), bir hakkın tesisi ve korunması (e), temel haklarınıza zarar vermemek kaydıyla meşru menfaat (f)."
+        ] },
+        { "baslik": "Kimlerle paylaşılır", "maddeler": [
+          "Diğer kullanıcılar: profiliniz, eklediğiniz işler ve belgeler uygulamaya giriş yapan herkese görünür. Teklifinizi yalnızca ilanın sahibi görür. Telefon numaranız yalnızca seçtiğiniz görünme kuralına göre gösterilir.",
+          "Hizmet sağlayıcılar: sunucu ve veritabanı (Supabase), SMS gönderimi yapan firma, anlık bildirim altyapısı (Expo, Google, Apple).",
+          "Yetkili kamu kurumları: kanunen zorunlu olduğunda."
+        ] },
+        { "baslik": "Yurt dışına aktarım", "maddeler": [
+          "Sunucularımız ({{sunucuBolgesi}}) ve bildirim altyapısı yurt dışındadır. Aktarım KVKK madde 9 uyarınca, Kişisel Verileri Koruma Kurulu'nun standart sözleşmesi gibi uygun güvencelerle yapılır."
+        ] },
+        { "baslik": "Saklama süresi", "maddeler": [
+          "Verileriniz hesabınız açık olduğu sürece saklanır. Hesabınızı silince profiliniz, işleriniz, teklifleriniz, mesajlarınız ve dosyalarınız silinir.",
+          "Yedeklerdeki kopyalar en geç 30 gün içinde kendiliğinden silinir. Şikayet kayıtları, hesabınızla bağı koparılarak ve yasal süreler boyunca saklanabilir."
+        ] },
+        { "baslik": "Haklarınız (KVKK madde 11)", "maddeler": [
+          "Verinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde ya da dışında kimlere aktarıldığını bilme.",
+          "Eksik ya da yanlış verinin düzeltilmesini, silinmesini veya yok edilmesini ve bunun aktarılan kişilere bildirilmesini isteme.",
+          "Yalnızca otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme, kanuna aykırı işleme yüzünden zarar görürseniz giderilmesini isteme.",
+          "Başvurunuzu Ayarlar > Sorun bildir bölümünden ya da {{eposta}} adresine iletebilirsiniz. En geç 30 gün içinde yanıtlanır. Yanıttan memnun kalmazsanız Kişisel Verileri Koruma Kurulu'na şikayette bulunabilirsiniz."
+        ] }
+      ]
+    },
+    "sartlar": {
+      "baslik": "Kullanım Şartları",
+      "bolumler": [
+        { "baslik": "Uygulama ne yapar", "maddeler": [
+          "TeklifSahası (\"Uygulama\"), inşaat firması, usta ve malzemecilerin birbirini bulup teklif vermesi ve haberleşmesi içindir. İşletmeci {{unvan}}'dır.",
+          "Uygulama işveren, aracı, komisyoncu ya da sözleşme tarafı değildir. Anlaşma, işin yapılması, malzeme teslimi ve ödeme tarafların kendi sorumluluğundadır. Uygulamadan ödeme yapılmaz.",
+          "Kullanıcıların kimliği, belgeleri, yeterliliği ve verdiği bilgiler uygulama tarafından doğrulanmaz. Anlaşmadan önce kendiniz kontrol edin."
+        ] },
+        { "baslik": "Hesap", "maddeler": [
+          "Kayıt olmak için 18 yaşından büyük olmalı ve kendi telefon numaranızı kullanmalısınız.",
+          "Verdiğiniz bilgiler doğru olmalı. Hesabınızla yapılan işlemlerden siz sorumlusunuz."
+        ] },
+        { "baslik": "Yasak içerik ve davranışlar", "maddeler": [
+          "Hakaret, tehdit, taciz, nefret söylemi, cinsel ya da şiddet içeren içerik paylaşmak yasaktır. Bunlara hiçbir şekilde izin verilmez.",
+          "Sahte ilan, sahte teklif, başkasının işini ya da fotoğrafını kendinizinmiş gibi göstermek, dolandırıcılık ve istenmeyen toplu mesaj yasaktır.",
+          "İzni olmayan kişilerin yüzü, araç plakası, açık adres ya da kimlik bilgisi görünen fotoğraf ve belge yüklemeyin."
+        ] },
+        { "baslik": "Şikayet, engelleme ve yaptırım", "maddeler": [
+          "Her kullanıcıyı uygulama içinden şikayet edebilir, istemediğiniz kişiyi engelleyebilirsiniz.",
+          "Şikayetler incelenir ve kural olarak 24 saat içinde işlem yapılır. Kurallara aykırı içerik kaldırılır, hesap askıya alınabilir ya da kapatılabilir."
+        ] },
+        { "baslik": "İçeriğiniz", "maddeler": [
+          "Yüklediğiniz içerik size aittir. Uygulamada gösterebilmemiz ve saklayabilmemiz için bize, hizmetle sınırlı ve ücretsiz bir kullanım izni verirsiniz."
+        ] },
+        { "baslik": "Sorumluluk", "maddeler": [
+          "Uygulama olduğu gibi sunulur; kesintisiz ve hatasız çalışacağı garanti edilmez. Kullanıcılar arasındaki anlaşmazlıklardan ve bunların doğurduğu zararlardan, kanunun izin verdiği ölçüde sorumlu değiliz. Tüketicinin kanundan doğan hakları saklıdır."
+        ] },
+        { "baslik": "Sona erdirme ve değişiklik", "maddeler": [
+          "Hesabınızı istediğiniz an Ayarlar'dan silebilirsiniz.",
+          "Şartlar değişirse güncel metin uygulamada yayınlanır ve sürüm tarihi değişir. Değişikliği kabul etmiyorsanız hesabınızı silebilirsiniz."
+        ] },
+        { "baslik": "Uygulanacak hukuk", "maddeler": [
+          "Türkiye Cumhuriyeti hukuku uygulanır. Uyuşmazlıklarda {{sehir}} mahkemeleri ve icra daireleri yetkilidir; tüketiciler için tüketici hakem heyeti ve mahkemelerine ilişkin kurallar saklıdır. İletişim: {{eposta}}."
+        ] }
+      ]
+    }
+  }
+}
