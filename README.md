@@ -97,3 +97,7 @@ Deneme için numara `0555 000 00 01`, kod `123456` (yalnızca yerel sunucuda). T
 ## Yayından önce
 
 Sunucu, SMS ve bildirim hesapları, gerçek telefonda deneme, hukuki metinlerin (şu an taslak) kontrolü ve mağaza hesapları gerekiyor. Tam liste: [YAPILACAKLAR.md](uygulama/yayin/YAPILACAKLAR.md)
+
+## Lisans
+
+© 2026 Mehmet Salih Tüysüz. Tüm hakları saklıdır; ayrıntı: [LICENSE](LICENSE)
